@@ -1,0 +1,6 @@
+requests>=2.31
+pillow>=10
+numpy
+opencv-python-headless>=4.8
+psutil>=5.9
+winotify>=1.1
