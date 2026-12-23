@@ -8,6 +8,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-FFD400?style=for-the-badge&logo=windows&logoColor=black&labelColor=111111)](#-requirements)
 [![Telegram](https://img.shields.io/badge/Telegram-Bot%20API-FFD400?style=for-the-badge&logo=telegram&logoColor=black&labelColor=111111)](https://core.telegram.org/bots/api)
 [![Project Archive](https://img.shields.io/badge/Project-Archive-FFD400?style=for-the-badge&labelColor=111111)](https://projectarchivie.netlify.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-FFD400?style=for-the-badge&labelColor=111111)](LICENSE)
 
 ![Last commit](https://img.shields.io/github/last-commit/project-archivie/telegram-bot?style=flat-square&color=FFD400&labelColor=111111)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-FFD400?style=flat-square&logo=opencv&logoColor=white&labelColor=111111)
@@ -82,6 +83,6 @@ The libraries in `requirements.txt` are installed for you on first start.
 
 Made by **[Project Archive](https://projectarchivie.netlify.app)** · *my push, your run*
 
-If you download and modify this project, giving credit to the original source is **required**.
+Released under the [MIT License](LICENSE). If you download and modify this project, giving credit to the original source is **required**.
 
 </div>
